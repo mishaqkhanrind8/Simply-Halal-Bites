@@ -22,3 +22,60 @@ h1 { font-size: 2rem; }
 h2 { font-size: 1.5rem; }
 p { font-size: 1rem; }
 
+nav.hidden {
+    display: none;
+}
+
+div.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+   display: flex;
+  justify-content: space-between;
+}
+div.navbar ul li a {
+    display: block;
+padding: 12px 16px;
+color: #2c2c2c;
+text-decoration: none;
+font-size: 1.5rem;
+}
+
+.menu-toggle {
+    font-size: 1.5rem;
+    border: none;
+    background-color: #fff;
+    padding: 12px 16px;
+}
+
+div.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* soft shadow all around */
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional Hover Effect (makes it pop nicely) */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card-img {
+    width: 100%;
+    height: 380px;
+}
+.card-img img {
+    width: 100%;
+    height: 100%;
+}
