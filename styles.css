@@ -244,11 +244,59 @@ footer ul li a {
   background: #666;
   color: #fff;
   font-size: 0.85rem;
-  padding: 5px 10px;
-  border-radius: 3px;
+  padding: 1px 10px;
   transition: all 0.3s ease;
 }
 
 footer ul li a:hover {
   background: #000;
+}
+
+@media  (max-width: 768px) {
+ 
+  div.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto;
+  gap: 3rem 1rem;
+  padding: 20px;
+}
+
+ footer.flex-container {
+    flex-wrap: wrap;              /* wrap enable */
+    justify-content: center;      /* center align after wrap */
+  }
+
+footer.flex-container > div {
+    flex: 1 1 calc(50% - 10px);
+}
+
+div.navbar ul li a {
+  font-size: 1.3rem;
+}
+
+}
+
+@media (max-width: 480px) {
+ 
+   div.grid-container {
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+  gap: 2rem 10px;
+  padding: 20px;
+}
+
+ footer.flex-container {
+    flex-wrap: wrap;              /* wrap enable */
+    justify-content: center;      /* center align after wrap */
+  }
+
+footer.flex-container > div {
+    flex: 1 1 100%;
+}
+
+div.navbar ul li a {
+  font-size: 1.2rem;
+}
 }
