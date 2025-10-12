@@ -48,25 +48,27 @@
 
 <!-- Header Section -->
 <header>
-    <!-- Navigation Menu (Hidden by Default) -->
-    <nav class="hidden">
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-    </nav>
+  <!-- Off-canvas Sidebar -->
+  <nav class="hidden">
+    <ul>
+      <li><a href="#">Dishes</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+  </nav>
 
-    <!-- Top Menu Bar -->
-    <div class="navbar">
+  <!-- Top Navbar -->
+  <div class="navbar">
     <ul>
       <li>
-  <button class="menu-toggle" aria-label="button toggler">☰</button>
-   </li>
-            <li><a href="#">Khan Restaurant & Café 🍴</a></li>
-            <li><a href="#">Mail</a></li>
-        </ul>
-    </div>
+        <!-- Buttons occupy same space -->
+        <button class="menu-toggle" aria-label="Menu Toggle">☰</button>
+        <button class="home-btn" aria-label="Home Button">Home</button>
+      </li>
+      <li><a href="#">Khan Restaurant & Café 🍴</a></li>
+      <li><a class="mail" href="#">Mail</a></li>
+    </ul>
+  </div>
 </header>
 
 <!-- Main Content Wrapper -->
@@ -201,7 +203,7 @@
     </div>
 
     <!-- Footer Section -->
-    <footer class="flex-container">
+    <footer class="flex-container" id="footer">
 
         <!-- Footer Left: Visit Info -->
         <div>
@@ -256,5 +258,7 @@
     </footer>
 
 </main>
+
+<script src="script.js"></script>
 </body>
 </html>
