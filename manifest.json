@@ -1,12 +1,21 @@
 {
-    "name":"Khan Restaurant & Café 🍴",
-    "short_name":"Khan Hotel 🍴",
-    "icons":[{"src":"assets/android-chrome-512x512.png",
-    "sizes":"192x192",
-    "type":"image/png"},
-    {"src":"assets/android-chrome-512x512.png",
-    "sizes":"512x512",
-    "type":"image/png"}],
-    "theme_color":"#ffffff",
-    "background_color":"#ffffff"
+  "name": "Khan Restaurant & Café 🍴",
+  "short_name": "Khan Hotel 🍴",
+  "icons": [
+    {
+      "src": "assets/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "browser",
+  "orientation": "any",
+  "start_url": "/index.html"
 }
