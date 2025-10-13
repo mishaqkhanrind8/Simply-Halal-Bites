@@ -375,4 +375,8 @@ div.navbar ul li a {
     height: 100%;
 }
 
+.wrapper {
+  padding-top: 4.5rem;
+}
+
 }
