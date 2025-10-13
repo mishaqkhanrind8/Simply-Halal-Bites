@@ -199,7 +199,7 @@ div.pagination ul li a:hover:not(.active) {
 
 #about {
   max-width: 800px;
-  margin: 10px auto 2.5rem;
+  padding: 10px auto 2.5rem;
 }
 
 div#about h2 {
@@ -211,6 +211,7 @@ div#about h2 {
 div#about h3,div#about h4, div#about p {
 text-align: center;
 margin: 10px auto;
+padding: 10px;
 }
 
 footer {
